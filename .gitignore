@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.env
+ClientSide/.env
+ClientSide/node_modules/
+ClientSide/dist/
+*.log
+.idea/
